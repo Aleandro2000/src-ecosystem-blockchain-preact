@@ -1,0 +1,38 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+.husky
+
+# Testing
+e2e
+test-results
+playwright-report
+blob-report
+playwright.config.ts
+
+# Editor & OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Docs
+*.md
+LICENCE
+TODO.txt
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
+logs
+
+# Config (not needed in image)
+.prettierrc
+eslint.config.js
+*.tsbuildinfo
+coverage
